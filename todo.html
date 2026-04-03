@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="todo.css" />
+    <title>TODO</title>
+  </head>
+  <body>
+    <div class="todo">
+      <h1 class="todo__title">Todo List</h1>
+
+      <ul class="todo__list">
+        <!-- example for test -->
+        <!-- <li class="todo__item">
+          <span class=".todo__text">Go to the supermarket </span>
+          <div class="todo__trash-icon"><i class="fa-solid fa-trash"></i></div>
+        </li>
+        <li class="todo__item">
+          <span class=".todo__text">Read a book</span>
+          <div class="todo__trash-icon"><i class="fa-solid fa-trash"></i></div>
+        </li>
+        <li class="todo__item ">
+          <span class=".todo__text done">Code a Pomodoro app</span>
+          <div class="todo__trash-icon"><i class="fa-solid fa-trash"></i></div>
+        </li> -->
+      </ul>
+      <!-- FORM -->
+      <form class="todo__form" id="todo-form">
+        <label for="todo-input" class="todo__label">Add new todo</label>
+        <input
+          type="text"
+          id="todo-input"
+          class="todo__input"
+          name="add"
+          placeholder="..."
+          required
+        />
+        <br />
+        <button type="submit" class="todo__btn">Add</button>
+      </form>
+    </div>
+    <script src="todo.js"></script>
+  </body>
+</html>
